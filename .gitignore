@@ -1,0 +1,22 @@
+# Competition data, checkpoints, and local run outputs stay untracked.
+datasets/*
+!datasets/.gitkeep
+data/
+train/
+test/
+*.zip
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.joblib
+*.npy
+ssl_mim_rbf_full_output/
+submission*.csv
+
+# Notebook and Python runtime files.
+.ipynb_checkpoints/
+notebook/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
